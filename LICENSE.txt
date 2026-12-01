@@ -1,0 +1,60 @@
+OUD LAB – CUSTOM LICENSE
+
+Copyright (c) 2026 George Naser. All Rights Reserved.
+
+1. OWNERSHIP
+
+All original samples, recordings, audio files, instrument presets, Decent Sampler instrument files, configurations, graphics, interface designs, and other original content included in OUD LAB are the intellectual property of George Naser.
+
+2. PERMITTED USE
+
+Users are granted a free, non-exclusive, non-transferable license to use OUD LAB for personal and commercial music production.
+
+You may:
+- Use the instrument and its samples in your own musical compositions.
+- Use the sounds in commercial music productions.
+- Release, distribute, publish, and monetize music created using OUD LAB.
+- Use the instrument in films, games, videos, and other audio-visual productions.
+
+No additional payment or attribution is required for these uses.
+
+3. RESTRICTIONS
+
+Without prior written permission from the copyright owner, you may NOT:
+
+- Resell, sublicense, or commercially redistribute OUD LAB or any part of it.
+- Redistribute, share, upload, or publish the original samples as standalone files or sample packs.
+- Modify, edit, remap, process, replace, or create derivative versions of the original samples.
+- Modify or redistribute the Decent Sampler instrument files, presets, configurations, or included interface assets.
+- Extract the samples for redistribution or use in another sampler or instrument.
+- Repackage, rebrand, or publish any part of this instrument as your own work.
+- Include the original content in another commercial or free sample library.
+
+4. REDISTRIBUTION
+
+You may share a link to the official OUD LAB GitHub repository.
+
+You may not upload or distribute copies of the instrument or its included content through other websites, platforms, repositories, or file-sharing services without written permission.
+
+5. THIRD-PARTY SOFTWARE
+
+OUD LAB requires Decent Sampler, which is developed and distributed by Decent Samples.
+
+Decent Sampler is a separate third-party product and is not owned by the creator of OUD LAB. Its trademarks, software, and licensing terms remain the property of their respective owners.
+
+6. COPYRIGHT AND PERMISSIONS
+
+All rights not expressly granted in this license are reserved by the copyright owner.
+
+For special permissions, commercial redistribution, modifications, or other licensing inquiries, please contact the copyright owner and obtain written authorization before proceeding.
+
+7. DISCLAIMER
+
+OUD LAB is provided "AS IS", without warranties of any kind, express or implied.
+
+The copyright owner shall not be held responsible for any damage or loss resulting from the use of this instrument.
+
+BY DOWNLOADING OR USING OUD LAB, YOU AGREE TO THE TERMS OF THIS LICENSE.
+
+Copyright (c) 2026 George Naser.
+All Rights Reserved.
